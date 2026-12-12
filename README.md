@@ -2,9 +2,9 @@
 
 Ph.D. student in Electrical Engineering at **POSTECH**. I work on speech enhancement for loud, real-world environments: streaming models whose latency can be tuned with a single knob, and fusion of acoustic microphones with body-conduction sensors (throat microphones, skin-vibration sensors) that keep picking up speech when the air is full of noise.
 
-Outside research I contribute to [Zed](https://github.com/zed-industries/zed)'s GPUI on Windows and work on [herdr-gpui](https://github.com/yskim3271/herdr-gpui), a native Herdr client built with Rust and GPUI for watching terminal sessions, Git worktrees, and coding-agent activity.
+Outside research I build tools for making animated characters and game art with coding agents.
 
-[Google Scholar](https://scholar.google.com/citations?user=ycxPMbgAAAAJ) · [TAPS dataset on Hugging Face](https://huggingface.co/datasets/yskim3271/Throat_and_Acoustic_Pairing_Speech_Dataset)
+[Google Scholar](https://scholar.google.com/citations?user=ycxPMbgAAAAJ) · [TAPS dataset on Hugging Face](https://huggingface.co/datasets/yskim3271/Throat_and_Acoustic_Pairing_Speech_Dataset) · [Threads](https://www.threads.com/@yskim3271)
 
 #### Selected publications
 
@@ -19,15 +19,32 @@ Outside research I contribute to [Zed](https://github.com/zed-industries/zed)'s 
 
 Full list on [Google Scholar](https://scholar.google.com/citations?user=ycxPMbgAAAAJ).
 
-#### Side project: 덕질 길잡이
+#### Projects
 
-<img align="right" width="110" src="assets/deokgil-map.png" alt="지도를 든 덕길이">
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://yskim3271.github.io/hybrid-voxel-sprite/"><img src="assets/voxel-vehicles.gif" width="100%" alt="Voxel vehicles driving, with diagonal bands that reveal the sprite slices, normals and ambient occlusion"></a>
+      <br><br>
+      <b><a href="https://github.com/yskim3271/hybrid-voxel-sprite">hybrid-voxel-sprite</a></b>
+      <br>
+      An open-source agent skill for moving pixel-art models. Sprite stacking normally shows gaps when the camera drops low, so each part is drawn as a real voxel volume instead. Runs in Three.js, Godot and Unity.
+      <br><br>
+      <a href="https://yskim3271.github.io/hybrid-voxel-sprite/">Live demo</a> · <a href="https://github.com/yskim3271/hybrid-voxel-sprite">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/live2d-faces.gif" width="100%" alt="Two anime faces turning, blinking and talking">
+      <br><br>
+      <b>Live2D automation</b> (in progress)
+      <br>
+      Turns one front-facing illustration into a Live2D-style character that moves in real time, aiming for the quality of a professional rigger. Head and eyes are working, the mouth is in progress, and hair and body come next.
+      <br><br>
+      Not public yet. <a href="https://www.threads.com/@yskim3271/post/DgzXM5mkV-W">Progress on Threads</a>
+    </td>
+  </tr>
+</table>
 
-[**덕질 길잡이 (Deokjil Giljabi)**](https://deokjiltrip.com) is a free site I run for K-drama and film fans. It maps filming locations with the scene and source for each spot, and turns them into one-day trips you can follow in order.
-
-[deokjiltrip.com](https://deokjiltrip.com) · [Threads @yskim3271](https://www.threads.com/@yskim3271)
-
-<br clear="right">
+I also run [덕질 길잡이 (Deokjil Giljabi)](https://deokjiltrip.com), a free map of K-drama and film locations.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yskim3271/yskim3271/output/github-snake-dark.svg">
