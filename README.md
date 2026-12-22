@@ -1,6 +1,6 @@
 ### Hi, I'm Yunsik Kim
 
-Ph.D. student in Electrical Engineering at **POSTECH**. I work on speech enhancement for loud, real-world environments: streaming models whose latency can be tuned with a single knob, and fusion of acoustic microphones with body-conduction sensors (throat microphones, skin-vibration sensors) that keep picking up speech when the air is full of noise.
+Ph.D. in Electrical Engineering from **POSTECH**. I work on speech enhancement for loud, real-world environments: streaming models whose latency can be tuned with a single knob, and fusion of acoustic microphones with body-conduction sensors (throat microphones, skin-vibration sensors) that keep picking up speech when the air is full of noise.
 
 Outside research I build tools for making animated characters and game art with coding agents.
 
