@@ -33,11 +33,11 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=ycxPMbgA
       <a href="https://yskim3271.github.io/hybrid-voxel-sprite/">Live demo</a> · <a href="https://github.com/yskim3271/hybrid-voxel-sprite">Code</a>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/live2d-faces.gif" width="100%" alt="Two anime faces turning, blinking and talking">
+      <img src="assets/live2d-mascot.webp" width="100%" alt="Anime character changing expressions, next to a full-body view of the same character moving">
       <br><br>
       <b>Live2D automation</b> (in progress)
       <br>
-      Turns one front-facing illustration into a Live2D-style character that moves in real time, aiming for the quality of a professional rigger. Head and eyes are working, the mouth is in progress, and hair and body come next.
+      Turns one front-facing illustration into a Live2D-style character that moves in real time, aiming for the quality of a professional rigger. Head, eyes, mouth, expressions, hair and body are all working.
       <br><br>
       Not public yet. <a href="https://www.threads.com/@yskim3271/post/DgzXM5mkV-W">Progress on Threads</a>
     </td>
