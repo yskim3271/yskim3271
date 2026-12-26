@@ -39,7 +39,7 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=ycxPMbgA
       <br>
       Turns one front-facing illustration into a Live2D-style character that moves in real time, aiming for the quality of a professional rigger. Head, eyes, mouth, expressions, hair and body are all working.
       <br><br>
-      Not public yet. <a href="https://www.threads.com/@yskim3271/post/DgzXM5mkV-W">Progress on Threads</a>
+      Not public yet. <a href="https://x.com/yskim_3271">Progress on X</a>
     </td>
   </tr>
 </table>
